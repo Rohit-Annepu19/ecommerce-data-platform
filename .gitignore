@@ -1,0 +1,33 @@
+
+# Python virtual environments
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Temporary files and logs
+*.log
+tmp/
+temp/
+
+# Local datasets (we will document how to download them)
+data/raw/
+data/processed/
+
+# IDE and operating system files
+.vscode/
+.DS_Store
+Thumbs.db
